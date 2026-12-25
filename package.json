@@ -1,9 +1,10 @@
 {
-  "name": "stream-token-server",
+  "name": "my-bot",
   "version": "1.0.0",
   "main": "server.js",
+  "type": "module",
   "scripts": {
-    "start": "node ."
+    "start": "node server.js"
   },
   "engines": {
     "node": ">=18"
